@@ -1,0 +1,29 @@
+# Dataset (downloaded separately; never commit)
+data/
+competition/
+*.parquet
+*.memmap
+*.npz
+*.npy
+*.pt
+
+# Generated caches, runs and logs
+prep_*/
+runs/
+logs/
+artifacts/
+predictions/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
